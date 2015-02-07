@@ -28,6 +28,8 @@ Arduino Board starts a Process. This process runs a command to take a picture us
 
 Arduino sketch is written in C. Every Arduino sketch consists of two blocks. The setup block and the loop block. The sketch receives the message from the Linino. Based on the message received, the Arduino Board performs
 the necessary action. The messages received by the arduino ranges from numbers zero to four.
+
+
 * 0(zero) - Arduino sets pin number 7 to LOW
 * 1(one) - Arduino sets pin number 7 to HIGH
 * 2(two) - Arduino sets pin number 8 to LOW
